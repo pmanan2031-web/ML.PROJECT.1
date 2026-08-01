@@ -20,7 +20,7 @@
 
 House prices depend on many factors such as
 
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="700">
+
 
 - 🏡 Area
 - 🛏 Bedrooms
