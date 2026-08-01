@@ -19,9 +19,8 @@ Data Analysis • Data Cleaning • Visualization • Machine Learning
 ---
 
 <p align="center">
-
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3Q4ZTBhMndkd3o3eXFhMzQ3Y29hNzVtcnB2d3JtdnF6ZXV0aDd2eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3vRfNA1p0rvhMSvS/giphy.gif" width="700">
-
+<img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="700">
+</p>
 </p>
 
 ---
