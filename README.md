@@ -1,473 +1,396 @@
-<!-- ====================================================== -->
-<!--                     HERO BANNER                         -->
-<!-- ====================================================== -->
+<!-- ===================================================== -->
+<!--               MACHINE LEARNING PROJECT 1              -->
+<!-- ===================================================== -->
 
 <h1 align="center">
 🤖 Machine Learning Project 1
 </h1>
 
 <h3 align="center">
-Data Analysis • Data Cleaning • Visualization • Machine Learning
+End-to-End Machine Learning | Data Cleaning | EDA | Feature Engineering | Model Building
 </h3>
 
 <p align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=900&lines=Welcome+to+My+Machine+Learning+Project!;Data+Cleaning+%7C+EDA+%7C+Feature+Engineering;Machine+Learning+Model+Building;Python+%7C+Pandas+%7C+Scikit-Learn;Thanks+for+Visiting+My+Repository+❤">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&weight=600&size=28&pause=1000&color=00A8FF&center=true&vCenter=true&width=900&lines=Welcome+to+My+Machine+Learning+Project!;Data+Cleaning+%7C+EDA+%7C+Machine+Learning;Python+%7C+Pandas+%7C+NumPy+%7C+Scikit-Learn;Thanks+For+Visiting+My+Repository+❤"/>
 
 </p>
 
 ---
 
-# 🛠️ Technologies & Libraries Used
+<p align="center">
 
-<table align="center">
-<tr>
+<a href="https://github.com/pmanan2031-web/ML.PROJECT.1">
+<img src="https://img.shields.io/github/stars/pmanan2031-web/ML.PROJECT.1?style=for-the-badge"/>
+</a>
 
-<td align="center" width="170">
+<img src="https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60"/>
+<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-red?style=for-the-badge&logo=pandas">
 
-### Python
+<img src="https://img.shields.io/badge/NumPy-Numerical-blue?style=for-the-badge&logo=numpy">
 
-Programming Language
+<img src="https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge&logo=scikitlearn">
 
-</td>
+<img src="https://img.shields.io/badge/Jupyter-Notebook-orange?style=for-the-badge&logo=jupyter">
 
-<td align="center" width="170">
+<img src="https://img.shields.io/badge/License-MIT-success?style=for-the-badge">
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="60"/>
-
-### Pandas
-
-Data Manipulation
-
-</td>
-
-<td align="center" width="170">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="60"/>
-
-### NumPy
-
-Numerical Computing
-
-</td>
-
-<td align="center" width="170">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="60"/>
-
-### Matplotlib
-
-Visualization
-
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center">
-
-<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="60"/>
-
-### Seaborn
-
-Statistical Charts
-
-</td>
-
-<td align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="60"/>
-
-### Scikit-Learn
-
-Machine Learning
-
-</td>
-
-<td align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="60"/>
-
-### Jupyter
-
-Notebook
-
-</td>
-
-<td align="center">
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="60"/>
-
-### GitHub
-
-Version Control
-
-</td>
-
-</tr>
-</table>
+</p>
 
 ---
+
+# 📖 About The Project
+
+Machine Learning Project 1 is an end-to-end data science project that demonstrates the complete Machine Learning workflow.
+
+The project focuses on transforming raw data into valuable insights by applying modern data preprocessing, visualization, feature engineering, and machine learning techniques.
+
+The objective is not only to build a predictive model but also to understand the complete lifecycle of a Machine Learning project.
+
 ---
 
 # 🎯 Project Objectives
 
-<p align="center">
+✔ Understand the dataset
 
-<img src="Images/project_objectives.png" width="900">
+✔ Clean raw data
 
-</p>
+✔ Handle missing values
 
-The primary objectives of this project are:
+✔ Remove duplicate records
 
-- 📥 Collect and understand the dataset.
-- 🧹 Clean and preprocess raw data.
-- 📊 Perform Exploratory Data Analysis (EDA).
-- ⚙️ Engineer meaningful features.
-- 🤖 Build and train Machine Learning models.
-- 📈 Evaluate model performance and generate insights.
+✔ Detect and treat outliers
 
----
----
+✔ Perform Exploratory Data Analysis
 
-# 🚀 About The Project
+✔ Build Machine Learning Models
 
-This repository contains my **Machine Learning Project 1**, where I performed an end-to-end Machine Learning workflow.
+✔ Evaluate model performance
 
-The project focuses on transforming raw data into meaningful insights through:
-
-- 📌 Data Collection
-- 🧹 Data Cleaning
-- 📊 Exploratory Data Analysis
-- ⚙️ Feature Engineering
-- 🤖 Machine Learning
-- 📈 Model Evaluation
-- 📉 Result Analysis
-
-This project demonstrates practical implementation of Data Science concepts using Python.
+✔ Generate meaningful insights
 
 ---
 
-# ⭐ Project Highlights
+# ✨ Project Highlights
 
-✨ Real-world Dataset
+🚀 End-to-End Machine Learning Workflow
 
-✨ Data Cleaning
+📊 Data Visualization
 
-✨ Missing Value Handling
+🧹 Data Cleaning
 
-✨ Duplicate Removal
+📈 Exploratory Data Analysis
 
-✨ Exploratory Data Analysis
+⚙ Feature Engineering
 
-✨ Data Visualization
+🤖 Machine Learning
 
-✨ Feature Engineering
+📉 Model Evaluation
 
-✨ Model Building
-
-✨ Model Evaluation
-
-✨ Professional Documentation
+📁 Professional Documentation
 
 ---
 
-# 🛠 Tech Stack
+# 🛠️ Technologies Used
 
-| Category | Technologies |
-|----------|--------------|
-| Programming | Python |
-| Notebook | Jupyter Notebook |
-| Data Processing | Pandas, NumPy |
-| Visualization | Matplotlib, Seaborn |
-| Machine Learning | Scikit-Learn |
-| IDE | Jupyter |
+<table>
+<tr>
 
----
+<td align="center">
 
-# 🏆 Repository Badges
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="65"/>
 
-<p align="center">
+### Python
 
-![](https://img.shields.io/badge/Python-3.13-blue)
+</td>
 
-![](https://img.shields.io/badge/Pandas-Library-red)
+<td align="center">
 
-![](https://img.shields.io/badge/NumPy-Library-blue)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="65"/>
 
-![](https://img.shields.io/badge/Scikit--Learn-ML-orange)
+### Pandas
 
-![](https://img.shields.io/badge/Matplotlib-Visualization-success)
+</td>
 
-![](https://img.shields.io/badge/Seaborn-Charts-purple)
+<td align="center">
 
-![](https://img.shields.io/badge/Jupyter-Notebook-orange)
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="65"/>
 
-![](https://img.shields.io/github/stars/pmanan2031-web/ML.PROJECT.1?style=social)
+### NumPy
 
-![](https://img.shields.io/github/forks/pmanan2031-web/ML.PROJECT.1?style=social)
+</td>
 
-</p>
+<td align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="65"/>
+
+### Scikit-Learn
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="65"/>
+
+### Matplotlib
+
+</td>
+
+<td align="center">
+
+<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="65"/>
+
+### Seaborn
+
+</td>
+
+<td align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="65"/>
+
+### Jupyter
+
+</td>
+
+<td align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="65"/>
+
+### GitHub
+
+</td>
+
+</tr>
+
+</table>
 
 ---
 
 # 📚 Table of Contents
 
-- Project Overview
-- Features
-- Technologies Used
-- Dataset Description
+- About Project
+- Project Objectives
+- Tech Stack
+- Dataset
 - Data Cleaning
-- Exploratory Data Analysis
+- EDA
 - Feature Engineering
-- Machine Learning Models
-- Model Evaluation
+- Machine Learning
 - Results
-- Output Screenshots
 - Installation
 - Project Structure
-- Future Improvements
+- Future Scope
 - Author
 
 ---
 
-# ✨ Features
+<!-- ===================================================== -->
+<!--                 DATASET SECTION                       -->
+<!-- ===================================================== -->
 
-✔ End-to-End Machine Learning Workflow
+# 📊 Dataset Overview
 
-✔ Professional Data Cleaning
+The dataset used in this project contains structured information that is processed using Data Science and Machine Learning techniques.
 
-✔ Missing Value Treatment
-
-✔ Outlier Detection
-
-✔ Exploratory Data Analysis
-
-✔ Correlation Analysis
-
-✔ Data Visualization
-
-✔ Model Training
-
-✔ Prediction
-
-✔ Performance Evaluation
-
-✔ Easy to Understand Code
-
-✔ Beginner Friendly
+The primary goal is to transform raw data into meaningful insights through preprocessing, visualization, feature engineering, and predictive modeling.
 
 ---
 
-# 📂 Repository Structure
+## 📌 Dataset Information
 
-```
-ML.PROJECT.1
-│
-├── Dataset
-│
-├── project1.ipynb
-│
-├── Images
-│
-├── README.md
-│
-└── requirements.txt
-```
-
----
-
-<p align="center">
-
-### ⭐ If you like this project, don't forget to Star the Repository ⭐
-
----
-# 📊 Dataset Information
-
-<p align="center">
-
-<img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="500">
-
-</p>
-
-The dataset used in this project contains structured information required for building and evaluating Machine Learning models.
-
-The dataset was carefully inspected before applying any Machine Learning algorithm.
-
-### Dataset Includes
-
-- Numerical Features
-- Categorical Features
-- Missing Values
-- Duplicate Records
-- Target Variable
-- Multiple Independent Variables
-
----
-
-# 📋 Dataset Summary
-
-| Property | Description |
-|----------|-------------|
-| Dataset Type | Structured Data |
-| Format | CSV |
-| Language | English |
-| Processing | Python Pandas |
-| Target | Prediction |
+| Property | Details |
+|----------|---------|
+| Dataset Type | Structured CSV Dataset |
+| Records | Multiple Records |
+| Features | Numerical & Categorical |
+| Target Variable | Available |
 | Missing Values | Checked |
-| Duplicate Records | Removed |
-| Outliers | Treated |
+| Duplicate Values | Removed |
+| Outliers | Detected & Treated |
+| Framework | Pandas |
 
 ---
 
-# 📑 Dataset Preview
-
-> *(Replace this image with your dataset screenshot.)*
-
-<p align="center">
-
-<img src="Images/dataset_preview.png" width="850">
-
-</p>
-
----
-
-# 🧹 Data Cleaning Pipeline
-
-<p align="center">
-
-<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="450">
-
-</p>
-
-Data Cleaning is one of the most important stages of any Machine Learning project.
-
-The following preprocessing steps were performed:
-
-✅ Imported Dataset
-
-✅ Checked Shape
-
-✅ Checked Data Types
-
-✅ Missing Value Detection
-
-✅ Missing Value Treatment
-
-✅ Duplicate Detection
-
-✅ Duplicate Removal
-
-✅ Feature Formatting
-
-✅ Outlier Detection
-
-✅ Data Validation
-
----
-
-# ⚙ Data Preprocessing Workflow
+# 📈 Dataset Workflow
 
 ```text
-Import Dataset
-      │
-      ▼
-Check Shape
-      │
-      ▼
-Data Types
-      │
-      ▼
-Missing Values
-      │
-      ▼
-Duplicate Records
-      │
-      ▼
-Outlier Detection
-      │
-      ▼
-Feature Engineering
-      │
-      ▼
-Clean Dataset Ready
+            Raw Dataset
+                 │
+                 ▼
+        Load CSV Dataset
+                 │
+                 ▼
+      Dataset Inspection
+                 │
+                 ▼
+      Missing Value Check
+                 │
+                 ▼
+     Duplicate Record Check
+                 │
+                 ▼
+      Outlier Detection
+                 │
+                 ▼
+     Data Transformation
+                 │
+                 ▼
+      Clean Dataset Ready
 ```
 
 ---
 
-# 🔍 Exploratory Data Analysis (EDA)
+# 🧹 Data Cleaning Process
 
-<p align="center">
+High-quality data is essential for building an accurate Machine Learning model.
 
-<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="500">
+The following preprocessing steps were performed.
 
-</p>
+### ✔ Data Import
 
-EDA helps understand the structure of the dataset before training the model.
-
-### Analysis Performed
-
-📌 Shape
-
-📌 Head()
-
-📌 Tail()
-
-📌 Describe()
-
-📌 Info()
-
-📌 Null Values
-
-📌 Duplicate Records
-
-📌 Correlation Matrix
-
-📌 Feature Distribution
-
-📌 Relationship Analysis
+- Loaded Dataset
+- Verified Dataset Shape
+- Displayed Sample Records
 
 ---
 
-# 📊 Data Visualizations
+### ✔ Missing Value Handling
 
-The following visualizations were generated during analysis:
+- Identified Missing Values
 
-✔ Histogram
+- Null Value Analysis
 
-✔ Count Plot
+- Filled Missing Values
 
-✔ Box Plot
+- Removed Unnecessary Records
 
-✔ Scatter Plot
+---
 
-✔ Heatmap
+### ✔ Duplicate Record Handling
 
-✔ Pair Plot
+- Checked Duplicate Rows
 
-✔ Distribution Plot
+- Removed Duplicate Records
+
+- Verified Data Consistency
+
+---
+
+### ✔ Outlier Detection
+
+- Box Plot Analysis
+
+- Statistical Detection
+
+- Outlier Treatment
+
+---
+
+### ✔ Data Type Verification
+
+- Integer
+
+- Float
+
+- Object
+
+- Datetime
+
+---
+
+### ✔ Feature Standardization
+
+- Formatting Columns
+
+- Encoding Categorical Variables
+
+- Feature Scaling
+
+---
+
+# 📊 Exploratory Data Analysis (EDA)
+
+Exploratory Data Analysis helps understand patterns hidden inside the dataset before applying Machine Learning algorithms.
+
+The following analyses were performed.
+
+✔ Dataset Shape
+
+✔ Dataset Information
+
+✔ Statistical Summary
+
+✔ Missing Values
+
+✔ Duplicate Values
 
 ✔ Correlation Matrix
+
+✔ Feature Distribution
+
+✔ Relationship Analysis
+
+✔ Target Variable Analysis
+
+---
+
+# 📉 Visualizations
+
+The project includes multiple visualizations for better understanding of the dataset.
+
+### Generated Charts
+
+📊 Histogram
+
+📊 Box Plot
+
+📊 Count Plot
+
+📊 Scatter Plot
+
+📊 Heatmap
+
+📊 Pair Plot
+
+📊 Distribution Plot
+
+📊 Correlation Matrix
 
 ---
 
 # 📷 Output Gallery
 
-## Dataset Information
+## Dataset Preview
 
 <p align="center">
-<img src="Images/info_output.png" width="850">
+
+<img src="Images/dataset_preview.png" width="900">
+
 </p>
 
 ---
 
-## Missing Values
+## Dataset Information
 
 <p align="center">
-<img src="Images/missing_values.png" width="850">
+
+<img src="Images/dataset_info.png" width="900">
+
+</p>
+
+---
+
+## Missing Value Analysis
+
+<p align="center">
+
+<img src="Images/missing_values.png" width="900">
+
 </p>
 
 ---
@@ -475,15 +398,9 @@ The following visualizations were generated during analysis:
 ## Correlation Heatmap
 
 <p align="center">
-<img src="Images/heatmap.png" width="850">
-</p>
 
----
+<img src="Images/heatmap.png" width="900">
 
-## Distribution Plot
-
-<p align="center">
-<img src="Images/distribution.png" width="850">
 </p>
 
 ---
@@ -491,91 +408,94 @@ The following visualizations were generated during analysis:
 ## Pair Plot
 
 <p align="center">
-<img src="Images/pairplot.png" width="850">
+
+<img src="Images/pairplot.png" width="900">
+
 </p>
 
 ---
 
-# 📈 Key Insights
-
-✔ Dataset successfully cleaned.
-
-✔ Missing values handled.
-
-✔ Duplicate records removed.
-
-✔ Data became ready for Machine Learning.
-
-✔ Feature relationships identified.
-
-✔ Important variables analyzed.
-
-✔ Dataset quality improved before model training.
-
----
-
-# 🚀 Next Stage
-
-After preprocessing, the cleaned dataset was used for:
-
-- Feature Engineering
-- Feature Selection
-- Machine Learning Model Building
-- Model Evaluation
-- Prediction
-- Performance Comparison
-
----
-
----
-
-# 🤖 Machine Learning Models
+## Box Plot
 
 <p align="center">
 
-<img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="450">
+<img src="Images/boxplot.png" width="900">
 
 </p>
 
-This project applies Machine Learning techniques after completing data preprocessing and feature engineering.
+---
 
-The workflow focuses on training, evaluating, and comparing model performance using standard Machine Learning practices.
+# 📊 Key Insights
+
+✅ Dataset successfully loaded.
+
+✅ Missing values identified and handled.
+
+✅ Duplicate records removed.
+
+✅ Outliers treated.
+
+✅ Data consistency improved.
+
+✅ Important feature relationships identified.
+
+✅ Dataset prepared for Machine Learning.
 
 ---
 
-# 🧠 Machine Learning Workflow
+# 🚀 Data Ready For
+
+✔ Feature Engineering
+
+✔ Train-Test Split
+
+✔ Machine Learning Model
+
+✔ Prediction
+
+✔ Model Evaluation
+
+---
+
+<!-- ===================================================== -->
+<!--            MACHINE LEARNING & RESULTS                 -->
+<!-- ===================================================== -->
+
+# 🤖 Machine Learning Model
+
+After cleaning and preprocessing the dataset, Machine Learning techniques were applied to build a predictive model.
+
+The workflow follows the standard Machine Learning lifecycle, ensuring that the data is properly prepared before training and evaluation.
+
+---
+
+## ⚙️ Machine Learning Workflow
 
 ```text
-Raw Dataset
-      │
-      ▼
-Data Cleaning
-      │
-      ▼
-EDA
-      │
-      ▼
-Feature Engineering
-      │
-      ▼
-Train-Test Split
-      │
-      ▼
-Model Training
-      │
-      ▼
-Prediction
-      │
-      ▼
-Performance Evaluation
-      │
-      ▼
-Final Result
+          Clean Dataset
+                │
+                ▼
+       Feature Engineering
+                │
+                ▼
+        Train-Test Split
+                │
+                ▼
+        Model Training
+                │
+                ▼
+         Model Prediction
+                │
+                ▼
+      Performance Evaluation
+                │
+                ▼
+          Final Insights
 ```
 
 ---
 
-# ⚙️ Model Development Steps
+# 🛠️ Model Development Steps
 
 ✔ Import Required Libraries
 
@@ -587,44 +507,37 @@ Final Result
 
 ✔ Train-Test Split
 
-✔ Train Machine Learning Model
+✔ Model Training
 
-✔ Predict Results
+✔ Prediction
 
-✔ Evaluate Performance
+✔ Performance Evaluation
 
-✔ Save Final Model
-
----
-
-# 📊 Model Evaluation
-
-The trained model was evaluated using standard Machine Learning metrics.
-
-### Performance Metrics
-
-📌 Accuracy Score
-
-📌 Precision
-
-📌 Recall
-
-📌 F1 Score
-
-📌 Mean Absolute Error (MAE)
-
-📌 Mean Squared Error (MSE)
-
-📌 Root Mean Squared Error (RMSE)
-
-📌 R² Score
+✔ Result Analysis
 
 ---
 
-# 📈 Model Performance
+# 📈 Model Evaluation
 
-| Metric | Status |
-|---------|---------|
+The model performance was evaluated using commonly used Machine Learning evaluation metrics.
+
+| Metric | Description |
+|---------|-------------|
+| Accuracy | Overall prediction accuracy |
+| Precision | Correct positive predictions |
+| Recall | Ability to identify positive cases |
+| F1 Score | Balance of Precision & Recall |
+| MAE | Mean Absolute Error |
+| MSE | Mean Squared Error |
+| RMSE | Root Mean Squared Error |
+| R² Score | Regression Performance |
+
+---
+
+# 📊 Model Performance
+
+| Process | Status |
+|----------|--------|
 | Data Cleaning | ✅ Completed |
 | Feature Engineering | ✅ Completed |
 | Model Training | ✅ Completed |
@@ -635,12 +548,10 @@ The trained model was evaluated using standard Machine Learning metrics.
 
 # 📷 Results
 
-## Model Prediction
+## Prediction Output
 
 <p align="center">
-
-<img src="Images/model_prediction.png" width="850">
-
+<img src="Images/prediction_output.png" width="900">
 </p>
 
 ---
@@ -648,26 +559,22 @@ The trained model was evaluated using standard Machine Learning metrics.
 ## Performance Graph
 
 <p align="center">
-
-<img src="Images/model_result.png" width="850">
-
+<img src="Images/model_performance.png" width="900">
 </p>
 
 ---
 
-## Final Output
+## Final Result
 
 <p align="center">
-
-<img src="Images/final_output.png" width="850">
-
+<img src="Images/final_result.png" width="900">
 </p>
 
 ---
 
 # 📂 Project Structure
 
-```
+```text
 ML.PROJECT.1
 │
 ├── Dataset/
@@ -677,9 +584,8 @@ ML.PROJECT.1
 │     ├── dataset_preview.png
 │     ├── heatmap.png
 │     ├── pairplot.png
-│     ├── distribution.png
-│     ├── model_prediction.png
-│     ├── final_output.png
+│     ├── prediction_output.png
+│     ├── final_result.png
 │
 ├── project1.ipynb
 │
@@ -700,13 +606,13 @@ Clone the repository
 git clone https://github.com/pmanan2031-web/ML.PROJECT.1.git
 ```
 
-Move into the project directory
+Move to project folder
 
 ```bash
 cd ML.PROJECT.1
 ```
 
-Install dependencies
+Install required libraries
 
 ```bash
 pip install -r requirements.txt
@@ -720,11 +626,24 @@ jupyter notebook
 
 Open
 
-```
+```text
 project1.ipynb
 ```
 
 Run all cells.
+
+---
+
+# 🚀 Future Improvements
+
+- 🔹 Hyperparameter Tuning
+- 🔹 Feature Selection
+- 🔹 Model Optimization
+- 🔹 Streamlit Web App
+- 🔹 Flask Deployment
+- 🔹 Power BI Dashboard
+- 🔹 Cloud Deployment
+- 🔹 Real-Time Prediction
 
 ---
 
@@ -733,26 +652,12 @@ Run all cells.
 | Technology | Purpose |
 |------------|---------|
 | Python | Programming |
-| Pandas | Data Manipulation |
+| Pandas | Data Analysis |
 | NumPy | Numerical Computing |
-| Matplotlib | Visualization |
-| Seaborn | Statistical Charts |
+| Matplotlib | Data Visualization |
+| Seaborn | Statistical Visualization |
 | Scikit-Learn | Machine Learning |
 | Jupyter Notebook | Development |
-
----
-
-# 🚀 Future Improvements
-
-- Deep Learning Models
-- Hyperparameter Tuning
-- Feature Selection
-- Model Deployment
-- Streamlit Web Application
-- Flask API
-- Power BI Dashboard
-- Real-Time Prediction
-- Cloud Deployment
 
 ---
 
@@ -762,18 +667,21 @@ Run all cells.
 
 🎓 MCA Student
 
-💻 Aspiring Data Analyst & Machine Learning Enthusiast
+📊 Aspiring Data Analyst
 
-### Connect with Me
+🤖 Machine Learning Enthusiast
+
+### 🔗 Connect With Me
 
 <p align="left">
 
 <a href="https://github.com/pmanan2031-web">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
+<!-- Replace with your LinkedIn profile -->
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 </p>
@@ -788,43 +696,29 @@ If you found this project helpful,
 
 🍴 Fork this Repository
 
-💬 Share your feedback
+📝 Share your feedback
 
 ---
 
 # 📜 License
 
-This repository is created for educational and learning purposes.
+This project is developed for educational and learning purposes.
 
-You are welcome to explore, learn, and build upon the concepts with appropriate attribution.
-
----
-
-<p align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:7B68EE&height=120&section=footer"/>
-
-</p>
-
-<h2 align="center">
-
-⭐ Thank You for Visiting My Repository ⭐
-
-</h2>
-
-<p align="center">
-
-Made with ❤️ by <b>Manan Patel</b>
-
-</p>
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=pmanan2031-web&label=Repository+Views&color=blue&style=for-the-badge">
-
-</p>
+You are free to use this project as a reference for learning and academic work.
 
 ---
+
+<p align="center">
+
+### ⭐ Thanks for Visiting My Repository ⭐
+
+**Made with ❤️ by Manan Patel**
+
+</p>
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=pmanan2031-web&label=Repository+Views&color=0e75b6&style=for-the-badge"/>
 
 </p>
 
