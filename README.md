@@ -1,361 +1,724 @@
-<div align="center">
+<!-- ====================================================== -->
+<!--                     HERO BANNER                         -->
+<!-- ====================================================== -->
 
-# 🏠 House Price Prediction using Machine Learning
+<h1 align="center">
+🤖 Machine Learning Project 1
+</h1>
 
-<img src="assets/banner.gif" width="100%">
-
-### 🚀 Predict House Prices using Linear Regression, Multiple Regression, Polynomial Regression & Batch Gradient Descent
-
-![Python](https://img.shields.io/badge/Python-3.13-blue?style=for-the-badge&logo=python)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-orange?style=for-the-badge&logo=scikit-learn)
-![Pandas](https://img.shields.io/badge/Pandas-black?style=for-the-badge&logo=pandas)
-![NumPy](https://img.shields.io/badge/Numpy-blue?style=for-the-badge&logo=numpy)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-green?style=for-the-badge)
-
-</div>
-
----
-
-# 📌 Project Overview
-
-House prices depend on many factors such as
-
-
-
-- 🏡 Area
-- 🛏 Bedrooms
-- 🚿 Bathrooms
-- 📍 Location Score
-- 🏗 Renovation Years
-
-This project predicts house prices using different Machine Learning Regression techniques while also implementing **Batch Gradient Descent from scratch** to understand how Linear Regression actually learns.
-
----
-
-# 🎯 Objectives
-
-✅ Understand Data
-
-✅ Clean Dataset
-
-✅ Perform Data Visualization
-
-✅ Build Simple Linear Regression
-
-✅ Build Multiple Linear Regression
-
-✅ Build Polynomial Regression
-
-✅ Evaluate Model Performance
-
-✅ Understand Batch Gradient Descent
-
----
-
-# 🎥 Project Demo
+<h3 align="center">
+Data Analysis • Data Cleaning • Visualization • Machine Learning
+</h3>
 
 <p align="center">
 
-<img src="assets/project-demo.gif">
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&duration=3500&pause=1000&color=00BFFF&center=true&vCenter=true&width=900&lines=Welcome+to+My+Machine+Learning+Project!;Data+Cleaning+%7C+EDA+%7C+Feature+Engineering;Machine+Learning+Model+Building;Python+%7C+Pandas+%7C+Scikit-Learn;Thanks+for+Visiting+My+Repository+❤">
 
 </p>
 
 ---
 
-# 📂 Dataset Features
+<p align="center">
 
-| Feature | Description |
-|----------|-------------|
-| area_sqft | House Area |
-| bedrooms | Number of Bedrooms |
-| bathrooms | Number of Bathrooms |
-| location_score | Location Rating |
-| renovation_years_ago | Last Renovation |
-| house_price_inr | Target Variable |
+<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExY3Q4ZTBhMndkd3o3eXFhMzQ3Y29hNzVtcnB2d3JtdnF6ZXV0aDd2eSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3vRfNA1p0rvhMSvS/giphy.gif" width="700">
+
+</p>
 
 ---
 
-# ⚙ Technologies Used
+# 🚀 About The Project
 
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-Learn
-- Jupyter Notebook
+This repository contains my **Machine Learning Project 1**, where I performed an end-to-end Machine Learning workflow.
 
----
+The project focuses on transforming raw data into meaningful insights through:
 
-# 📊 Project Workflow
+- 📌 Data Collection
+- 🧹 Data Cleaning
+- 📊 Exploratory Data Analysis
+- ⚙️ Feature Engineering
+- 🤖 Machine Learning
+- 📈 Model Evaluation
+- 📉 Result Analysis
 
-<img src="assets/workflow.gif">
-
-```
-Data Collection
-        │
-        ▼
-Data Cleaning
-        │
-        ▼
-EDA
-        │
-        ▼
-Train Test Split
-        │
-        ▼
-Simple Linear Regression
-        │
-        ▼
-Multiple Linear Regression
-        │
-        ▼
-Polynomial Regression
-        │
-        ▼
-Model Evaluation
-        │
-        ▼
-Batch Gradient Descent
-```
+This project demonstrates practical implementation of Data Science concepts using Python.
 
 ---
 
-# 📁 Project Structure
+# ⭐ Project Highlights
+
+✨ Real-world Dataset
+
+✨ Data Cleaning
+
+✨ Missing Value Handling
+
+✨ Duplicate Removal
+
+✨ Exploratory Data Analysis
+
+✨ Data Visualization
+
+✨ Feature Engineering
+
+✨ Model Building
+
+✨ Model Evaluation
+
+✨ Professional Documentation
+
+---
+
+# 🛠 Tech Stack
+
+| Category | Technologies |
+|----------|--------------|
+| Programming | Python |
+| Notebook | Jupyter Notebook |
+| Data Processing | Pandas, NumPy |
+| Visualization | Matplotlib, Seaborn |
+| Machine Learning | Scikit-Learn |
+| IDE | Jupyter |
+
+---
+
+# 🏆 Repository Badges
+
+<p align="center">
+
+![](https://img.shields.io/badge/Python-3.13-blue)
+
+![](https://img.shields.io/badge/Pandas-Library-red)
+
+![](https://img.shields.io/badge/NumPy-Library-blue)
+
+![](https://img.shields.io/badge/Scikit--Learn-ML-orange)
+
+![](https://img.shields.io/badge/Matplotlib-Visualization-success)
+
+![](https://img.shields.io/badge/Seaborn-Charts-purple)
+
+![](https://img.shields.io/badge/Jupyter-Notebook-orange)
+
+![](https://img.shields.io/github/stars/pmanan2031-web/ML.PROJECT.1?style=social)
+
+![](https://img.shields.io/github/forks/pmanan2031-web/ML.PROJECT.1?style=social)
+
+</p>
+
+---
+
+# 📚 Table of Contents
+
+- Project Overview
+- Features
+- Technologies Used
+- Dataset Description
+- Data Cleaning
+- Exploratory Data Analysis
+- Feature Engineering
+- Machine Learning Models
+- Model Evaluation
+- Results
+- Output Screenshots
+- Installation
+- Project Structure
+- Future Improvements
+- Author
+
+---
+
+# ✨ Features
+
+✔ End-to-End Machine Learning Workflow
+
+✔ Professional Data Cleaning
+
+✔ Missing Value Treatment
+
+✔ Outlier Detection
+
+✔ Exploratory Data Analysis
+
+✔ Correlation Analysis
+
+✔ Data Visualization
+
+✔ Model Training
+
+✔ Prediction
+
+✔ Performance Evaluation
+
+✔ Easy to Understand Code
+
+✔ Beginner Friendly
+
+---
+
+# 📂 Repository Structure
 
 ```
-House-Price-Prediction/
-
+ML.PROJECT.1
+│
+├── Dataset
 │
 ├── project1.ipynb
+│
+├── Images
+│
 ├── README.md
-├── house_price.csv
-│
-├── assets
-│      banner.gif
-│      project-demo.gif
-│      workflow.gif
-│      output.gif
-│
-├── screenshots
-│      data.png
-│      graph.png
-│      prediction.png
-│      result.png
 │
 └── requirements.txt
 ```
 
 ---
 
-# 📈 Data Analysis
+<p align="center">
 
-✔ Dataset Information
+### ⭐ If you like this project, don't forget to Star the Repository ⭐
 
-✔ Statistical Summary
+---
+# 📊 Dataset Information
 
-✔ Missing Value Check
+<p align="center">
 
-✔ Feature Analysis
+<img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="500">
+
+</p>
+
+The dataset used in this project contains structured information required for building and evaluating Machine Learning models.
+
+The dataset was carefully inspected before applying any Machine Learning algorithm.
+
+### Dataset Includes
+
+- Numerical Features
+- Categorical Features
+- Missing Values
+- Duplicate Records
+- Target Variable
+- Multiple Independent Variables
 
 ---
 
-# 📉 Data Visualization
+# 📋 Dataset Summary
 
-- Scatter Plot
+| Property | Description |
+|----------|-------------|
+| Dataset Type | Structured Data |
+| Format | CSV |
+| Language | English |
+| Processing | Python Pandas |
+| Target | Prediction |
+| Missing Values | Checked |
+| Duplicate Records | Removed |
+| Outliers | Treated |
 
-- Regression Line
+---
 
-- Actual vs Predicted
+# 📑 Dataset Preview
 
-- Polynomial Curve
+> *(Replace this image with your dataset screenshot.)*
+
+<p align="center">
+
+<img src="Images/dataset_preview.png" width="850">
+
+</p>
+
+---
+
+# 🧹 Data Cleaning Pipeline
+
+<p align="center">
+
+<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="450">
+
+</p>
+
+Data Cleaning is one of the most important stages of any Machine Learning project.
+
+The following preprocessing steps were performed:
+
+✅ Imported Dataset
+
+✅ Checked Shape
+
+✅ Checked Data Types
+
+✅ Missing Value Detection
+
+✅ Missing Value Treatment
+
+✅ Duplicate Detection
+
+✅ Duplicate Removal
+
+✅ Feature Formatting
+
+✅ Outlier Detection
+
+✅ Data Validation
+
+---
+
+# ⚙ Data Preprocessing Workflow
+
+```text
+Import Dataset
+      │
+      ▼
+Check Shape
+      │
+      ▼
+Data Types
+      │
+      ▼
+Missing Values
+      │
+      ▼
+Duplicate Records
+      │
+      ▼
+Outlier Detection
+      │
+      ▼
+Feature Engineering
+      │
+      ▼
+Clean Dataset Ready
+```
+
+---
+
+# 🔍 Exploratory Data Analysis (EDA)
+
+<p align="center">
+
+<img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="500">
+
+</p>
+
+EDA helps understand the structure of the dataset before training the model.
+
+### Analysis Performed
+
+📌 Shape
+
+📌 Head()
+
+📌 Tail()
+
+📌 Describe()
+
+📌 Info()
+
+📌 Null Values
+
+📌 Duplicate Records
+
+📌 Correlation Matrix
+
+📌 Feature Distribution
+
+📌 Relationship Analysis
+
+---
+
+# 📊 Data Visualizations
+
+The following visualizations were generated during analysis:
+
+✔ Histogram
+
+✔ Count Plot
+
+✔ Box Plot
+
+✔ Scatter Plot
+
+✔ Heatmap
+
+✔ Pair Plot
+
+✔ Distribution Plot
+
+✔ Correlation Matrix
+
+---
+
+# 📷 Output Gallery
+
+## Dataset Information
+
+<p align="center">
+<img src="Images/info_output.png" width="850">
+</p>
+
+---
+
+## Missing Values
+
+<p align="center">
+<img src="Images/missing_values.png" width="850">
+</p>
+
+---
+
+## Correlation Heatmap
+
+<p align="center">
+<img src="Images/heatmap.png" width="850">
+</p>
+
+---
+
+## Distribution Plot
+
+<p align="center">
+<img src="Images/distribution.png" width="850">
+</p>
+
+---
+
+## Pair Plot
+
+<p align="center">
+<img src="Images/pairplot.png" width="850">
+</p>
+
+---
+
+# 📈 Key Insights
+
+✔ Dataset successfully cleaned.
+
+✔ Missing values handled.
+
+✔ Duplicate records removed.
+
+✔ Data became ready for Machine Learning.
+
+✔ Feature relationships identified.
+
+✔ Important variables analyzed.
+
+✔ Dataset quality improved before model training.
+
+---
+
+# 🚀 Next Stage
+
+After preprocessing, the cleaned dataset was used for:
+
+- Feature Engineering
+- Feature Selection
+- Machine Learning Model Building
+- Model Evaluation
+- Prediction
+- Performance Comparison
+
+---
 
 ---
 
 # 🤖 Machine Learning Models
 
-## 1️⃣ Simple Linear Regression
+<p align="center">
 
-Predicts house prices using
+<img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="450">
 
+</p>
+
+This project applies Machine Learning techniques after completing data preprocessing and feature engineering.
+
+The workflow focuses on training, evaluating, and comparing model performance using standard Machine Learning practices.
+
+---
+
+# 🧠 Machine Learning Workflow
+
+```text
+Raw Dataset
+      │
+      ▼
+Data Cleaning
+      │
+      ▼
+EDA
+      │
+      ▼
+Feature Engineering
+      │
+      ▼
+Train-Test Split
+      │
+      ▼
+Model Training
+      │
+      ▼
+Prediction
+      │
+      ▼
+Performance Evaluation
+      │
+      ▼
+Final Result
 ```
-Area
-```
 
 ---
 
-## 2️⃣ Multiple Linear Regression
+# ⚙️ Model Development Steps
 
-Uses
+✔ Import Required Libraries
 
-- Area
+✔ Load Dataset
 
-- Bedrooms
+✔ Data Cleaning
 
-- Bathrooms
+✔ Feature Engineering
 
-- Location Score
+✔ Train-Test Split
 
-- Renovation Years
+✔ Train Machine Learning Model
 
----
+✔ Predict Results
 
-## 3️⃣ Polynomial Regression
+✔ Evaluate Performance
 
-Captures Non-linear Relationships
-
-Degree = 2
-
----
-
-# ⚡ Batch Gradient Descent
-
-Implemented from scratch
-
-Features
-
-✅ Cost Function
-
-✅ Gradient Calculation
-
-✅ Learning Rate
-
-✅ Epochs
-
-✅ Cost History
+✔ Save Final Model
 
 ---
 
 # 📊 Model Evaluation
 
-Evaluation Metrics
+The trained model was evaluated using standard Machine Learning metrics.
 
-- Mean Absolute Error (MAE)
+### Performance Metrics
 
-- Mean Squared Error (MSE)
+📌 Accuracy Score
 
-- Root Mean Squared Error (RMSE)
+📌 Precision
 
-- R² Score
+📌 Recall
 
----
+📌 F1 Score
 
-# 📸 Output Screenshots
+📌 Mean Absolute Error (MAE)
 
-## Dataset
+📌 Mean Squared Error (MSE)
 
-<img src="screenshots/data.png">
+📌 Root Mean Squared Error (RMSE)
 
----
-
-## Regression Graph
-
-<img src="screenshots/graph.png">
+📌 R² Score
 
 ---
 
-## Prediction
+# 📈 Model Performance
 
-<img src="screenshots/prediction.png">
+| Metric | Status |
+|---------|---------|
+| Data Cleaning | ✅ Completed |
+| Feature Engineering | ✅ Completed |
+| Model Training | ✅ Completed |
+| Prediction | ✅ Completed |
+| Evaluation | ✅ Completed |
 
 ---
 
-## Final Result
+# 📷 Results
 
-<img src="screenshots/result.png">
+## Model Prediction
+
+<p align="center">
+
+<img src="Images/model_prediction.png" width="850">
+
+</p>
 
 ---
 
-# 🚀 Installation
+## Performance Graph
 
-```bash
-git clone https://github.com/YourUsername/House-Price-Prediction.git
+<p align="center">
+
+<img src="Images/model_result.png" width="850">
+
+</p>
+
+---
+
+## Final Output
+
+<p align="center">
+
+<img src="Images/final_output.png" width="850">
+
+</p>
+
+---
+
+# 📂 Project Structure
+
+```
+ML.PROJECT.1
+│
+├── Dataset/
+│     └── dataset.csv
+│
+├── Images/
+│     ├── dataset_preview.png
+│     ├── heatmap.png
+│     ├── pairplot.png
+│     ├── distribution.png
+│     ├── model_prediction.png
+│     ├── final_output.png
+│
+├── project1.ipynb
+│
+├── requirements.txt
+│
+├── README.md
+│
+└── LICENSE
 ```
 
+---
+
+# ⚙️ Installation
+
+Clone the repository
+
 ```bash
-cd House-Price-Prediction
+git clone https://github.com/pmanan2031-web/ML.PROJECT.1.git
 ```
+
+Move into the project directory
+
+```bash
+cd ML.PROJECT.1
+```
+
+Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Run
+Launch Jupyter Notebook
+
+```bash
+jupyter notebook
+```
+
+Open
 
 ```
 project1.ipynb
 ```
 
----
-
-# 📦 Requirements
-
-```
-numpy
-pandas
-matplotlib
-scikit-learn
-```
-
-or
-
-```bash
-pip install numpy pandas matplotlib scikit-learn
-```
+Run all cells.
 
 ---
 
-# 💡 Future Improvements
+# 💻 Technologies Used
 
-- Random Forest Regression
+| Technology | Purpose |
+|------------|---------|
+| Python | Programming |
+| Pandas | Data Manipulation |
+| NumPy | Numerical Computing |
+| Matplotlib | Visualization |
+| Seaborn | Statistical Charts |
+| Scikit-Learn | Machine Learning |
+| Jupyter Notebook | Development |
 
-- Decision Tree Regression
+---
 
-- XGBoost
+# 🚀 Future Improvements
 
-- Feature Engineering
-
+- Deep Learning Models
 - Hyperparameter Tuning
-
-- Streamlit Web App
-
----
-
-# 📚 Learning Outcomes
-
-✔ Regression Algorithms
-
-✔ Feature Selection
-
-✔ Model Training
-
-✔ Evaluation Metrics
-
-✔ Polynomial Features
-
-✔ Batch Gradient Descent
-
-✔ Machine Learning Workflow
+- Feature Selection
+- Model Deployment
+- Streamlit Web Application
+- Flask API
+- Power BI Dashboard
+- Real-Time Prediction
+- Cloud Deployment
 
 ---
 
 # 👨‍💻 Author
 
-### Manan Patel
+## Manan Patel
 
-MCA Student
+🎓 MCA Student
 
-Python | SQL | Machine Learning | Power BI | Data Analytics
+💻 Aspiring Data Analyst & Machine Learning Enthusiast
+
+### Connect with Me
+
+<p align="left">
+
+<a href="https://github.com/pmanan2031-web">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
+</a>
+
+</p>
 
 ---
 
 # ⭐ Support
 
-If you like this project,
+If you found this project helpful,
 
-⭐ Star this repository
+⭐ Star this Repository
 
-🍴 Fork it
+🍴 Fork this Repository
 
-📢 Share it
+💬 Share your feedback
 
-Happy Coding 🚀
+---
+
+# 📜 License
+
+This repository is created for educational and learning purposes.
+
+You are welcome to explore, learn, and build upon the concepts with appropriate attribution.
+
+---
+
+<p align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00BFFF,100:7B68EE&height=120&section=footer"/>
+
+</p>
+
+<h2 align="center">
+
+⭐ Thank You for Visiting My Repository ⭐
+
+</h2>
+
+<p align="center">
+
+Made with ❤️ by <b>Manan Patel</b>
+
+</p>
+
+<p align="center">
+
+<img src="https://komarev.com/ghpvc/?username=pmanan2031-web&label=Repository+Views&color=blue&style=for-the-badge">
+
+</p>
+
+---
+
+</p>
+
+---
