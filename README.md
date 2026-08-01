@@ -18,9 +18,99 @@ Data Analysis • Data Cleaning • Visualization • Machine Learning
 
 ---
 
-<p align="center">
-<img src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="700">
-</p>
+# 🛠️ Technologies & Libraries Used
+
+<table align="center">
+<tr>
+
+<td align="center" width="170">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60"/>
+
+### Python
+
+Programming Language
+
+</td>
+
+<td align="center" width="170">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="60"/>
+
+### Pandas
+
+Data Manipulation
+
+</td>
+
+<td align="center" width="170">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="60"/>
+
+### NumPy
+
+Numerical Computing
+
+</td>
+
+<td align="center" width="170">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="60"/>
+
+### Matplotlib
+
+Visualization
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center">
+
+<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="60"/>
+
+### Seaborn
+
+Statistical Charts
+
+</td>
+
+<td align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" width="60"/>
+
+### Scikit-Learn
+
+Machine Learning
+
+</td>
+
+<td align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" width="60"/>
+
+### Jupyter
+
+Notebook
+
+</td>
+
+<td align="center">
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="60"/>
+
+### GitHub
+
+Version Control
+
+</td>
+
+</tr>
+</table>
+
+---
 
 ---
 
