@@ -111,7 +111,26 @@ Version Control
 </table>
 
 ---
+---
 
+# 🎯 Project Objectives
+
+<p align="center">
+
+<img src="Images/project_objectives.png" width="900">
+
+</p>
+
+The primary objectives of this project are:
+
+- 📥 Collect and understand the dataset.
+- 🧹 Clean and preprocess raw data.
+- 📊 Perform Exploratory Data Analysis (EDA).
+- ⚙️ Engineer meaningful features.
+- 🤖 Build and train Machine Learning models.
+- 📈 Evaluate model performance and generate insights.
+
+---
 ---
 
 # 🚀 About The Project
