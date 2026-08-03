@@ -499,7 +499,9 @@ The project can be enhanced with several advanced features in the future.
 - 🔥 Better Model Accuracy
 
 ---
-<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=gradient&text=🏠%20House%20Price%20Prediction&fontSize=45&fontColor=ffffff&animation=fadeIn"/>
+🎯 OutPut
+
+
+
 
